@@ -44,6 +44,7 @@ public class MatchingTest {
         Shape shape1 = new Circle(5.0);
         Shape shape2 = new Rectangle(4.0, 6.0);
         Shape shape3 = new Square(3.0);
+        // Other shape3 = new Other(3.0);
 
         describeWithMatching(shape1); // Cercle de rayon 5.0
         describeWithMatching(shape2); // Rectangle de 4.0 x 6.0
